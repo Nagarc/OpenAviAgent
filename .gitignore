@@ -1,0 +1,53 @@
+# Environment files (never commit real keys)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Generated newsletters
+aviation_newsletter_*.txt
+aviation_newsletter_*.html
+aviation_newsletter_*.json
+
+# Logs
+*.log
+logs/
+
+# Runtime state (generated at runtime, not useful to others)
+last_prompts/
+seen_urls.json
+issue_counter.json
+
+# Test / scratch source configs
+sources_single.json
+sources_test.json
+
+# Internal project notes
+CLEANUP.md
+PROJECT_HISTORY.md
+STAGING_MODE.md
+
+# Legacy / archived code
+archive/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

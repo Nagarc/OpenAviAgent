@@ -1,0 +1,160 @@
+{
+  "sources": [
+    {
+      "name": "Simple Flying",
+      "url": "https://simpleflying.com/feed/",
+      "enabled": true,
+      "category": "Commercial Aviation"
+    },
+    {
+      "name": "Aviation Week",
+      "url": "https://aviationweek.com/rss.xml",
+      "enabled": true,
+      "category": "Industry News"
+    },
+    {
+      "name": "Aviation Today",
+      "url": "https://www.aviationtoday.com/feed/",
+      "enabled": true,
+      "category": "Technology & Operations"
+    },
+    {
+      "name": "Airport Technology",
+      "url": "https://www.airport-technology.com/feed/",
+      "enabled": true,
+      "category": "Airport Infrastructure"
+    },
+    {
+      "name": "The Aviationist",
+      "url": "https://theaviationist.com/feed/",
+      "enabled": true,
+      "category": "Military Aviation"
+    },
+    {
+      "name": "AirlineReporter",
+      "url": "https://www.airlinereporter.com/feed/",
+      "enabled": true,
+      "category": "Airlines"
+    },
+    {
+      "name": "Avgeekery.com",
+      "url": "https://avgeekery.com/feed/",
+      "enabled": true,
+      "category": "General Aviation News"
+    },
+    {
+      "name": "Australian Aviation",
+      "url": "https://australianaviation.com.au/feed/",
+      "enabled": true,
+      "category": "General Aviation News"
+    },
+    {
+      "name": "NYC Aviation Blog",
+      "url": "http://www.nycaviation.com/feed",
+      "enabled": true,
+      "category": "Airport Infrastructure"
+    },
+    {
+      "name": "EX-YU Aviation News",
+      "url": "https://feeds.feedburner.com/Ex-yuAviationNews",
+      "enabled": true,
+      "category": "Airlines"
+    },
+    {
+      "name": "Ch-Aviation Blog",
+      "url": "https://about.ch-aviation.com/feed/",
+      "enabled": true,
+      "category": "Airlines"
+    },
+    {
+      "name": "Fear of Landing",
+      "url": "https://fearoflanding.com/feed/",
+      "enabled": true,
+      "category": "General Aviation News"
+    },
+    {
+      "name": "The Aviation Blog",
+      "url": "https://www.theaviationblog.com/blog-feed.xml",
+      "enabled": true,
+      "category": "General Aviation News"
+    },
+    {
+      "name": "Flight To Success",
+      "url": "https://karlenepetitt.blogspot.com/feeds/posts/default",
+      "enabled": true,
+      "category": "Aviation Training"
+    },
+    {
+      "name": "Epsilon Aviation",
+      "url": "https://epsilonaviation.wordpress.com/feed/",
+      "enabled": true,
+      "category": "General Aviation News"
+    },
+    {
+      "name": "Sam Chui Blog",
+      "url": "https://samchui.com/feed/",
+      "enabled": true,
+      "category": "Commercial Aviation"
+    },
+    {
+      "name": "Flightworx Blog",
+      "url": "https://www.flightworx.aero/feed/",
+      "enabled": true,
+      "category": "Aviation Business"
+    },
+    {
+      "name": "Aviation Business News",
+      "url": "https://www.aviationbusinessnews.com/feed/",
+      "enabled": true,
+      "category": "Aviation Business"
+    },
+    {
+      "name": "General Aviation News",
+      "url": "https://generalaviationnews.com/feed/",
+      "enabled": true,
+      "category": "General Aviation News"
+    },
+    {
+      "name": "Rambles in the Air",
+      "url": "https://airbornerambler.wordpress.com/feed/",
+      "enabled": true,
+      "category": "General Aviation News"
+    },
+    {
+      "name": "Altitudes Magazine",
+      "url": "https://www.altitudesmagazine.com/category/news/feed/",
+      "enabled": true,
+      "category": "Commercial Aviation"
+    },
+    {
+      "name": "Veryon Blog",
+      "url": "https://veryon.com/blog/rss.xml",
+      "enabled": true,
+      "category": "Aviation Technology"
+    },
+    {
+      "name": "Hush-Kit",
+      "url": "https://hushkit.net/feed/",
+      "enabled": true,
+      "category": "Military Aviation"
+    },
+    {
+      "name": "Aviation Week Network",
+      "url": "https://aviationweek.com/awn-rss/feed",
+      "enabled": true,
+      "category": "General Aviation Industry"
+    },
+    {
+      "name": "Airline Industry Newswire",
+      "url": "https://airlines.einnews.com/all_rss",
+      "enabled": true,
+      "category": "Airline Industry"
+    }
+  ],
+  "settings": {
+    "timeout": 30000,
+    "retryOnFail": true,
+    "maxRetries": 3,
+    "continueOnFail": true
+  }
+}
